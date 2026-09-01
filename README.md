@@ -10,3 +10,8 @@
 
 - [Keyboard-interactive cleanup](https://github.com/libssh2/libssh2/pull/2517) - [upstream commit](https://github.com/libssh2/libssh2/commit/75b472cf0e8b790d60d485d5b2332a957beaa2d7)
 - [Hostkey test cleanup](https://github.com/libssh2/libssh2/pull/2518) - [upstream commit](https://github.com/libssh2/libssh2/commit/fb2b6d576e220b9da681766ddc965e6d693142ff)
+
+## libuv
+
+- [Linux io_uring file-request cancellation](https://github.com/libuv/libuv/pull/5229) - [upstream commit](https://github.com/libuv/libuv/commit/426fdadaeb6eb03734a56225b905f890547bb032)
+- [v1.x backport of io_uring cancellation](https://github.com/libuv/libuv/pull/5252) - [upstream commit](https://github.com/libuv/libuv/commit/162e4c0124ff8fe87af0269c33efa07889ed92da)
