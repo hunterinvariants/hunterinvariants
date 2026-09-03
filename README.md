@@ -16,3 +16,7 @@
 
 - [Linux io_uring file-request cancellation](https://github.com/libuv/libuv/pull/5229) - [upstream commit](https://github.com/libuv/libuv/commit/426fdadaeb6eb03734a56225b905f890547bb032)
 - [v1.x backport of io_uring cancellation](https://github.com/libuv/libuv/pull/5252) - [upstream commit](https://github.com/libuv/libuv/commit/162e4c0124ff8fe87af0269c33efa07889ed92da)
+
+## quinn
+
+- [DATAGRAM-aware tail-loss probes](https://github.com/quinn-rs/quinn/pull/2794) - [upstream commit](https://github.com/quinn-rs/quinn/commit/6469478cf9c54f48bfe845154edd5b94cf9d2aff)
