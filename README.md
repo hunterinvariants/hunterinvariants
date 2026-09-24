@@ -20,3 +20,7 @@
 ## quinn
 
 - [DATAGRAM-aware tail-loss probes](https://github.com/quinn-rs/quinn/pull/2794) - [upstream commit](https://github.com/quinn-rs/quinn/commit/6469478cf9c54f48bfe845154edd5b94cf9d2aff)
+
+## AWS s2n-quic
+
+- [Return FRAME_ENCODING_ERROR for empty NEW_TOKEN frames](https://github.com/aws/s2n-quic/pull/3273) - [upstream commit](https://github.com/aws/s2n-quic/commit/22ef5348c40bf3af584cef6fbf9f496dc9e10187)
