@@ -24,3 +24,7 @@
 ## AWS s2n-quic
 
 - [Return FRAME_ENCODING_ERROR for empty NEW_TOKEN frames](https://github.com/aws/s2n-quic/pull/3273) - [upstream commit](https://github.com/aws/s2n-quic/commit/22ef5348c40bf3af584cef6fbf9f496dc9e10187)
+
+## Microsoft eBPF for Windows
+
+- [Windows/Linux BPF API behavior parity tests](https://github.com/microsoft/ebpf-for-windows/pull/5511) - [upstream commit](https://github.com/microsoft/ebpf-for-windows/commit/c00ad8e04201eb6e45ce57b3f4e8ecac76a4b3ea)
