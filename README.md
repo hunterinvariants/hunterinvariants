@@ -28,3 +28,10 @@
 ## Microsoft eBPF for Windows
 
 - [Windows/Linux BPF API behavior parity tests](https://github.com/microsoft/ebpf-for-windows/pull/5511) - [upstream commit](https://github.com/microsoft/ebpf-for-windows/commit/c00ad8e04201eb6e45ce57b3f4e8ecac76a4b3ea)
+- [Version comments for pinned GitHub Actions](https://github.com/microsoft/ebpf-for-windows/pull/5747) - [upstream commit](https://github.com/microsoft/ebpf-for-windows/commit/8d1ab8a8a086ae6267ed30dc8e6e02ad2b8568b1)
+- [Windows/Linux hash-map update parity tests](https://github.com/microsoft/ebpf-for-windows/pull/5748) - [upstream commit](https://github.com/microsoft/ebpf-for-windows/commit/d38eabe5a09e6e00837999de04e8a345f554175b)
+
+## Bitcoin Core
+
+- [Opt-in headless Windows ARM64 Guix build](https://github.com/bitcoin/bitcoin/pull/37124) - open pull request
+- [Script stack regression test for DUP followed by 1ADD](https://github.com/bitcoin/bitcoin/pull/37112) - open pull request
