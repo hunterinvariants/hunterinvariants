@@ -1,5 +1,3 @@
-# hunterinvariants
-
 I work on systems, security and verification. Right now I'm building Bitcoin wallet tooling and checking protocol proposals against test vectors.
 
 [Bitcoin tooling](#bitcoin-tooling) · [Protocol review](#bitcoin-protocol-review) · [Open contributions](#open-contributions) · [Upstream contributions](#selected-upstream-contributions)
