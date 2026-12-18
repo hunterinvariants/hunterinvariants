@@ -8,9 +8,7 @@ I work on systems, security and verification. Right now I'm building Bitcoin wal
 
 ## Bitcoin protocol review
 
-- **P2QOP.** Reviewed when a wallet should retire an address after its E control block is disclosed. [Mailing-list discussion](https://mirror.b10c.me/lists/bitcoindev/CADdN2%2BSpjCbVs8Jf_DCTXpy4_ZevuZ-yLoiEDkLeWuXz1BRfLQ%40mail.gmail.com/T/)
-- **FROST PSBTs.** Proposed rules for how combiners merge transaction-modifiability flags. [Mailing-list proposal](https://mirror.b10c.me/lists/bitcoindev/CADdN2%2BScEWD%3DDVJfKn70h_SEpweJxRghGRD0nc9i0Y%2BW8%3DD3Ew%40mail.gmail.com/)
-- **P2MR descriptors.** Checked how branches pair across leaves and how the parser handles unequal tuple lengths. [Mailing-list review](https://mirror.b10c.me/lists/bitcoindev/4b13dc80-9319-4932-af25-4f0b17b4bf48n%40googlegroups.com/T/) · [Added test vectors](https://github.com/jeanpablojp/bips/commit/7d8f99e92edf93426268130dd3c0aa827d60cf2d)
+[P2QOP wallet exposure](https://mirror.b10c.me/lists/bitcoindev/CADdN2%2BSpjCbVs8Jf_DCTXpy4_ZevuZ-yLoiEDkLeWuXz1BRfLQ%40mail.gmail.com/T/) · [FROST PSBT combiner rules](https://github.com/bitcoin/bips/pull/2425) · [P2MR multipath test vectors](https://github.com/jeanpablojp/bips/commit/7d8f99e92edf93426268130dd3c0aa827d60cf2d)
 
 ## Bitcoin tooling
 
