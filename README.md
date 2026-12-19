@@ -1,35 +1,4 @@
-I work on systems, security and verification. Right now I'm building Bitcoin wallet tooling and checking protocol proposals against test vectors.
-
-[Bitcoin tooling](#bitcoin-tooling) · [Protocol review](#bitcoin-protocol-review) · [Open contributions](#open-contributions) · [Upstream contributions](#selected-upstream-contributions)
-
-## Current work
-
-[**bitcoin-pq-exposure**](https://github.com/hunterinvariants/bitcoin-pq-exposure) is a Rust tool that shows which Bitcoin outputs already expose their public keys and which transactions revealed them. It can also prioritize outputs for migration and prepare unsigned PSBTs. [Migration workflow](https://github.com/hunterinvariants/bitcoin-pq-exposure#plan-a-migration)
-
-## Bitcoin protocol review
-
-[P2QOP wallet exposure](https://mirror.b10c.me/lists/bitcoindev/CADdN2%2BSpjCbVs8Jf_DCTXpy4_ZevuZ-yLoiEDkLeWuXz1BRfLQ%40mail.gmail.com/T/) · [FROST PSBT combiner rules](https://github.com/bitcoin/bips/pull/2425) · [P2MR multipath test vectors](https://github.com/jeanpablojp/bips/commit/7d8f99e92edf93426268130dd3c0aa827d60cf2d)
-
-## Bitcoin tooling
-
-- [**Reproducible mainnet test vectors**](https://github.com/hunterinvariants/bitcoin-pq-exposure/tree/main/spec/test-vectors) — exposure cases pinned to block 978700.
-- [**Independent verification**](https://github.com/hunterinvariants/bitcoin-pq-exposure/blob/main/docs/verify.md) — verify scanner results with Python checkers and test the migration workflow with Bitcoin Core in regtest.
-
-## Open contributions
-
-### Bitcoin Core
-
-- **Script tests.** Check that incrementing a duplicate leaves the original stack item unchanged. [Bitcoin Core #37112](https://github.com/bitcoin/bitcoin/pull/37112)
-
-### Bitcoin libraries
-
-- **rust-bitcoin.** Validate the input index when computing a Taproot sighash without `ANYONECANPAY`. [rust-bitcoin #7429](https://github.com/rust-bitcoin/rust-bitcoin/pull/7429)
-
-### Bitcoin infrastructure
-
-- **Windows ARM64 builds.** Add an opt-in headless Guix build for Bitcoin Core. [Bitcoin Core #37124](https://github.com/bitcoin/bitcoin/pull/37124) · [Native ARM64 regtest](https://github.com/hunterinvariants/bitcoin/actions/runs/47557789971) · [Related Guix package submission](https://codeberg.org/guix/guix/pulls/13059)
-- **Electrum client.** Reduce memory use for batched requests by waking only requests waiting on the reader. [rust-electrum-client #247](https://github.com/bitcoindevkit/rust-electrum-client/pull/247)
-- **Electrum server.** Split electrs mempool transaction batches by estimated response size. [electrs #1384](https://github.com/romanz/electrs/pull/1384)
+I work on systems, security and verification. I reproduce bugs, compare behavior across platforms and write regression tests.
 
 ## Selected upstream contributions
 
@@ -48,3 +17,11 @@ I work on systems, security and verification. Right now I'm building Bitcoin wal
 | Microsoft eBPF for Windows | [Windows/Linux BPF API behavior parity tests](https://github.com/microsoft/ebpf-for-windows/pull/5511) | [c00ad8e](https://github.com/microsoft/ebpf-for-windows/commit/c00ad8e04201eb6e45ce57b3f4e8ecac76a4b3ea) |
 | Microsoft eBPF for Windows | [Version comments for pinned GitHub Actions](https://github.com/microsoft/ebpf-for-windows/pull/5747) | [8d1ab8a](https://github.com/microsoft/ebpf-for-windows/commit/8d1ab8a8a086ae6267ed30dc8e6e02ad2b8568b1) |
 | Microsoft eBPF for Windows | [Windows/Linux hash-map update parity tests](https://github.com/microsoft/ebpf-for-windows/pull/5748) | [d38eabe](https://github.com/microsoft/ebpf-for-windows/commit/d38eabe5a09e6e00837999de04e8a345f554175b) |
+
+## Open pull requests
+
+- [Bitcoin Core #37124](https://github.com/bitcoin/bitcoin/pull/37124) — Add an opt-in headless Windows ARM64 build with Guix. [Native ARM64 regtest](https://github.com/hunterinvariants/bitcoin/actions/runs/47557789971) · [Guix package](https://codeberg.org/guix/guix/pulls/13059)
+- [Bitcoin Core #37112](https://github.com/bitcoin/bitcoin/pull/37112) — Check that incrementing a duplicate leaves the original stack item unchanged.
+- [rust-bitcoin #7429](https://github.com/rust-bitcoin/rust-bitcoin/pull/7429) — Validate the Taproot input index when computing a signature hash without `ANYONECANPAY`.
+- [rust-electrum-client #247](https://github.com/bitcoindevkit/rust-electrum-client/pull/247) — Avoid quadratic memory use in batched requests.
+- [electrs #1384](https://github.com/romanz/electrs/pull/1384) — Limit mempool transaction batches by estimated response size.
