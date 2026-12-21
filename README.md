@@ -18,10 +18,3 @@ I work on systems, security and verification. I reproduce bugs, compare behavior
 | Microsoft eBPF for Windows | [Version comments for pinned GitHub Actions](https://github.com/microsoft/ebpf-for-windows/pull/5747) | [8d1ab8a](https://github.com/microsoft/ebpf-for-windows/commit/8d1ab8a8a086ae6267ed30dc8e6e02ad2b8568b1) |
 | Microsoft eBPF for Windows | [Windows/Linux hash-map update parity tests](https://github.com/microsoft/ebpf-for-windows/pull/5748) | [d38eabe](https://github.com/microsoft/ebpf-for-windows/commit/d38eabe5a09e6e00837999de04e8a345f554175b) |
 
-## Open pull requests
-
-- [Bitcoin Core #37124](https://github.com/bitcoin/bitcoin/pull/37124) — Add an opt-in headless Windows ARM64 build with Guix. [Native ARM64 regtest](https://github.com/hunterinvariants/bitcoin/actions/runs/47557789971) · [Guix package](https://codeberg.org/guix/guix/pulls/13059)
-- [Bitcoin Core #37112](https://github.com/bitcoin/bitcoin/pull/37112) — Check that incrementing a duplicate leaves the original stack item unchanged.
-- [rust-bitcoin #7429](https://github.com/rust-bitcoin/rust-bitcoin/pull/7429) — Validate the Taproot input index when computing a signature hash without `ANYONECANPAY`.
-- [rust-electrum-client #247](https://github.com/bitcoindevkit/rust-electrum-client/pull/247) — Avoid quadratic memory use in batched requests.
-- [electrs #1384](https://github.com/romanz/electrs/pull/1384) — Limit mempool transaction batches by estimated response size.
