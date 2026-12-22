@@ -1,4 +1,17 @@
+![Kubernetes — Workload scaling • Recovery — Snapshot restores • Storage — CSI block volumes • Verification — Data integrity](./systems.svg)
+
 I work on systems, security and verification. I reproduce bugs, compare behavior across platforms and write regression tests.
+
+I test whether Kubernetes workloads recover after failures and compare restored data with the original.
+
+## Selected open pull requests
+
+| Project | Change | Status |
+| --- | --- | --- |
+| [Kanister #4376](https://github.com/kanisterio/kanister/pull/4376) | Retry workload scaling after conflicts and transient API errors | Open |
+| [kubestr #425](https://github.com/kastenhq/kubestr/pull/425) | Configure the test volume size for CSI snapshot and restore checks | Open |
+| [Kopia #5973](https://github.com/kopia/kopia/pull/5973) | Prevent a WaitGroup panic when gRPC writes overlap with Flush | Open |
+| [democratic-csi #584](https://github.com/democratic-csi/democratic-csi/pull/584) | Fix raw block device lookup for publish, resize and volume stats | Open |
 
 ## Selected upstream contributions
 
